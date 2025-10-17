@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation';
 import {
   Sidebar,
   SidebarHeader,
+  SidebarContent,
   SidebarMenu,
   SidebarMenuItem,
   SidebarMenuButton,
@@ -12,7 +13,6 @@ import {
   SidebarInset,
   SidebarProvider,
   SidebarTrigger,
-  SidebarContent,
 } from '@/components/ui/sidebar';
 import {
   FileText,
@@ -93,10 +93,10 @@ function UserProfile() {
           alt="User"
           data-ai-hint="profile picture"
         />
-        <AvatarFallback>JD</AvatarFallback>
+        <AvatarFallback>M</AvatarFallback>
       </Avatar>
       <div className="flex flex-col">
-        <span className="font-semibold text-primary-foreground">Jane Doe</span>
+        <span className="font-semibold text-primary-foreground">Meena</span>
         <span className="text-sm text-primary-foreground/80">Fresher</span>
       </div>
     </div>

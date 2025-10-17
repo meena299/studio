@@ -126,8 +126,8 @@ export const interviewQuestions: InterviewQuestion[] = [
     {
         category: "Behavioral Questions",
         questions: [
-            { id: 'b1', question: "Tell me about yourself.", answer: "Structure your answer around three points: your present, past, and future. Start with your current situation (e.g., 'I'm a recent Computer Science graduate...'), briefly mention your past experiences (key projects, internships), and end with your future goals and why you're excited about this specific role and company." },
-            { id: 'b2', question: "What are your strengths and weaknesses?", answer: "For strengths, choose 2-3 that are relevant to the job (e.g., 'problem-solving', 'fast learner'). For weaknesses, pick a genuine but non-critical weakness and show how you're working on it (e.g., 'I used to struggle with public speaking, so I joined a club to practice and have become much more confident.')." },
+            { id: 'b1', question: "Tell me about yourself.", answer: "Structure your answer around three points: your present, past, and future. Start with your current situation (e.g., 'I\'m a recent Computer Science graduate...'), briefly mention your past experiences (key projects, internships), and end with your future goals and why you\'re excited about this specific role and company." },
+            { id: 'b2', question: "What are your strengths and weaknesses?", answer: "For strengths, choose 2-3 that are relevant to the job (e.g., 'problem-solving', 'fast learner'). For weaknesses, pick a genuine but non-critical weakness and show how you\'re working on it (e.g., 'I used to struggle with public speaking, so I joined a club to practice and have become much more confident.')." },
             { id: 'b3', question: "Why do you want to work for this company?", answer: "Do your research. Mention specific things about the company that appeal to you, such as their mission, a product you admire, their company culture, or recent achievements. Connect this to your own values and career goals." },
         ]
     },
@@ -135,22 +135,22 @@ export const interviewQuestions: InterviewQuestion[] = [
         category: "Technical Questions (General)",
         questions: [
             { id: 't1', question: "What is the difference between a list and a tuple in Python?", answer: "The main difference is that lists are mutable (can be changed) while tuples are immutable (cannot be changed after creation). This means lists are good for collections of items that might need to change, while tuples are good for fixed data that shouldn't be altered." },
-            { id: 't2', question: "Explain the box model in CSS.", answer: "The CSS box model is a box that wraps around every HTML element. It consists of: margins, borders, padding, and the actual content. It's a fundamental concept for controlling layout and spacing on a web page." },
-            { id: 't3', question: "What is an API?", answer: "API stands for Application Programming Interface. It's a set of rules and tools that allows different software applications to communicate with each other. For example, a web app might use a weather API to get and display weather information without having to collect that data itself." },
+            { id: 't2', question: "Explain the box model in CSS.", answer: "The CSS box model is a box that wraps around every HTML element. It consists of: margins, borders, padding, and the actual content. It\'s a fundamental concept for controlling layout and spacing on a web page." },
+            { id: 't3', question: "What is an API?", answer: "API stands for Application Programming Interface. It\'s a set of rules and tools that allows different software applications to communicate with each other. For example, a web app might use a weather API to get and display weather information without having to collect that data itself." },
         ]
     }
 ];
 
 export const portfolioData: Portfolio = {
-    name: "Jane Doe",
+    name: "Meena",
     title: "Aspiring Software Developer",
-    avatarUrl: "https://picsum.photos/seed/jane-doe-portfolio/200/200",
+    avatarUrl: "https://picsum.photos/seed/meena-portfolio/200/200",
     contact: {
-        email: "jane.doe@email.com",
+        email: "meena@email.com",
         phone: "123-456-7890",
-        linkedin: "linkedin.com/in/janedoe",
-        github: "github.com/janedoe",
-        website: "janedoe.dev",
+        linkedin: "linkedin.com/in/meena",
+        github: "github.com/meena",
+        website: "meena.dev",
     },
     summary: "A recent Computer Science graduate with a passion for creating elegant and efficient software solutions. Eager to apply my knowledge of JavaScript, React, and Node.js to solve real-world problems and contribute to a forward-thinking team. A quick learner with strong problem-solving skills and a collaborative mindset.",
     education: [
