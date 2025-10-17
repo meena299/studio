@@ -195,7 +195,7 @@ export const portfolioData: Portfolio = {
         {
             name: "JavaScript Algorithms and Data Structures",
             issuer: "freeCodeCamp",
-            year: "2023",
+            year: "2022",
         }
     ]
 };
@@ -220,6 +220,8 @@ export const resumeTemplates = [
       description: "A traditional, no-nonsense format trusted by recruiters.",
     },
   ];
+
+    
 
     
 
