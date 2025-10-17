@@ -4,8 +4,8 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
   Sidebar,
-  SidebarHeader,
   SidebarContent,
+  SidebarHeader,
   SidebarMenu,
   SidebarMenuItem,
   SidebarMenuButton,
@@ -97,7 +97,7 @@ function UserProfile() {
       </Avatar>
       <div className="flex flex-col">
         <span className="font-semibold text-primary-foreground">Meena</span>
-        <span className="text-sm text-primary-foreground/80">Fresher</span>
+        <span className="text-sm text-primary-foreground/80">Professional Designer</span>
       </div>
     </div>
   );
@@ -146,3 +146,5 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     </SidebarProvider>
   );
 }
+
+    

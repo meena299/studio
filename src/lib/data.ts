@@ -144,7 +144,7 @@ export const interviewQuestions: InterviewQuestion[] = [
 
 export const portfolioData: Portfolio = {
     name: "Meena",
-    title: "Aspiring Software Developer",
+    title: "Professional Designer",
     avatarUrl: "https://picsum.photos/seed/meena-portfolio/200/200",
     contact: {
         email: "meena@email.com",
@@ -220,5 +220,7 @@ export const resumeTemplates = [
       description: "A traditional, no-nonsense format trusted by recruiters.",
     },
   ];
+
+    
 
     
