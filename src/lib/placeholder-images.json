@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "resume-template-1",
+      "description": "A modern, minimalist resume template.",
+      "imageUrl": "https://picsum.photos/seed/resume1/600/800",
+      "imageHint": "resume template"
+    },
+    {
+      "id": "resume-template-2",
+      "description": "A creative professional resume template.",
+      "imageUrl": "https://picsum.photos/seed/resume2/600/800",
+      "imageHint": "resume template"
+    },
+    {
+      "id": "resume-template-3",
+      "description": "A classic chronological resume template.",
+      "imageUrl": "https://picsum.photos/seed/resume3/600/800",
+      "imageHint": "resume template"
+    }
+  ]
 }
