@@ -1,3 +1,4 @@
+
 import type { Job, CommunityPost, InterviewQuestion, Portfolio } from '@/lib/types';
 import { placeholderImages } from '@/lib/placeholder-images.json';
 
@@ -158,7 +159,7 @@ export const portfolioData: Portfolio = {
             institution: "University of Technology",
             degree: "Bachelor of Science in Computer Science",
             period: "2020 - 2024",
-            details: "Graduated with Honors (GPA: 3.8/4.0). Coursework included Data Structures, Algorithms, Web Development, and Database Management."
+            details: "Graduated with Honors (GPA: 3.8/4.0). Cleared 2 semesters in the first year. Coursework included Data Structures, Algorithms, Web Development, and Database Management."
         }
     ],
     projects: [
@@ -219,3 +220,5 @@ export const resumeTemplates = [
       description: "A traditional, no-nonsense format trusted by recruiters.",
     },
   ];
+
+    
